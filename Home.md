@@ -18,4 +18,4 @@ following categories:
 
 ***
 
-[Return to Repository Index](https://github.com/RHieger/nodejs-the-complete-gide)
+[Return to Repository Index](https://github.com/RHieger/nodejs-the-complete-guide)
