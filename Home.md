@@ -8,11 +8,11 @@ comprise the online course.
 As I progress through the course, I will be posting resources and notes on this Wiki in the
 following categories:
 
-### [Important Definitions](https://github.com/RHieger/javascript-complete-guide-2020/wiki/Important-Definitions)
+### [Important Definitions](https://github.com/RHieger/nodejs-the-complete-guide/wiki/Important-Definitions)
 
-### [Resources](https://github.com/RHieger/javascript-complete-guide-2020/wiki/Resources)
+### [Resources](https://github.com/RHieger/nodejs-the-complete-guide/wiki/Resources)
 
-### [Tutorials](https://github.com/RHieger/javascript-complete-guide-2020/wiki/Tutorials)
+### [Tutorials](https://github.com/RHieger/nodejs-the-complete-guide/wiki/Tutorials)
 
 ### [Tools](https://github.com/RHieger/javascript-complete-guide-2020/wiki/Tools)
 
