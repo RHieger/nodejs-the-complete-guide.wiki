@@ -8,7 +8,7 @@ This page will define, and if appropriate, exemplify core concepts covered in th
 
 Figure 1.1 below gives brief definitions of what Node.js is, and what it is **_not:_**
 
-![Fig. 1.1: What is Node.js?](wiki-assets/what-is-nodejs-fig1.1.png)  
+![Fig. 1.1: What is Node.js?](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/what-is-nodejs-fig1.1.png)  
 ##### Fig 1.1 What is Node.js?
 
 ***
