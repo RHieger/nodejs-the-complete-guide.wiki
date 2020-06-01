@@ -13,7 +13,11 @@ Figure 1.1 below gives brief definitions of what Node.js is, and what it is **_n
 
 ### Lecture 5: Understanding the Role &amp; Usage of Node.js
 
+Figure 1.2 below demonstrates the usage of Node.js on the server and its relation to the front
+end within the browser.
 
+![Fig. 1.2: Node.js on the Server](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/nodejs-on-the-server.fig1.2.png)  
+##### Fig 1.2 Node.js on the Server  
 
 ***
 
