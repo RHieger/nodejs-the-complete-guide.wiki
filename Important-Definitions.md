@@ -9,7 +9,7 @@ This page will define, and if appropriate, exemplify core concepts covered in th
 Figure 1.1 below gives brief definitions of what Node.js is, and what it is **_not:_**
 
 ![Fig. 1.1: What is Node.js?](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/what-is-nodejs-fig1.1.png)  
-##### Fig 1.1 What is Node.js?
+##### Fig. 1.1 What is Node.js?
 
 ### Lecture 5: Understanding the Role &amp; Usage of Node.js
 
@@ -17,7 +17,14 @@ Figure 1.2 below demonstrates the usage of Node.js on the server and its relatio
 end within the browser.
 
 ![Fig. 1.2: Node.js on the Server](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/nodejs-on-the-server.fig1.2.png)  
-##### Fig 1.2 Node.js on the Server  
+##### Fig. 1.2 Node.js on the Server  
+
+### Lecture 6: Course Outline
+
+Figure 1.3 below gives a concise outline of a densely-packed course.
+
+![Fig. 1.3: Course Outline](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/course-outline-fig1.3.png)  
+##### Fig. 1.3 Course Outline  
 
 ***
 
