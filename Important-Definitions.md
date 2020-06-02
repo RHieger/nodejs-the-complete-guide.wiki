@@ -26,6 +26,14 @@ Figure 1.3 below gives a concise outline of a densely-packed course.
 ![Fig. 1.3: Course Outline](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/course-outline-fig1.3.png)  
 ##### Fig. 1.3 Course Outline  
 
+### Lecture 8: Working with the REPL vs. Using Files. 
+
+Figure 1.4 below illustrates the command line tooling for interactive execution of Node.js code. This
+is called the REPL.  
+
+![Fig. 1.4: The REPL](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/repl-fig1.4.png)  
+##### Fig. 1.4 The REPL
+
 ***
 
 [Return to Wiki Home](https://github.com/RHieger/nodejs-the-complete-guide/wiki)
