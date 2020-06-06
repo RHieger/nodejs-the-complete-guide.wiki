@@ -40,6 +40,8 @@ is called the REPL.
 
 Figure 3.5 below outlines the key concepts that will be covered in this module.
 
+![Fig. 3.5: Module Outline](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/section-3-outline.fig3.5.png)
+##### Fig. 3.5: Module Outline  
 
 ***
 
