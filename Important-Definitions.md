@@ -33,6 +33,9 @@ is called the REPL.
 
 ![Fig. 1.4: The REPL](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/repl-fig1.4.png)  
 ##### Fig. 1.4 The REPL
+***
+## Section II: Understanding the Basics  
+
 
 ***
 
