@@ -52,10 +52,10 @@ Figure 3.6 below gives a thumbnail sketch&mdash;for review purposes&mdash;of how
 
 ***
 
-Figure 3.7 below shows a sampling of core modules included out-of-the-box with Node.js. The most important ones illustrated below are **http** and **https**.
+Figure 3.7 below shows a definition of the function of **http** and **https** protocols, both of which are critical in Node.js development.
 
 ![Fig. 3.7: A Sampling of Core Node.js Modules](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/section-3-http-https.fig3.7.png)
-##### Fig 3.7: A Sampling of Core Node.js Modules
+##### Fig 3.7: Function of http and https Protocols
 
 ***
 
