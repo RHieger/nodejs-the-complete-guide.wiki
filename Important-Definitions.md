@@ -52,4 +52,11 @@ Figure 3.6 below gives a thumbnail sketch&mdash;for review purposes&mdash;of how
 
 ***
 
+Figure 3.7 below shows a sampling of core modules included out-of-the-box with Node.js. The most important ones illustrated below are **http** and **https**.
+
+![Fig. 3.7: A Sampling of Core Node.js Modules](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/section-3-http-https.fig3.7.png)
+##### Fig 3.7: A Sampling of Core Node.js Modules
+
+***
+
 [Return to Wiki Home](https://github.com/RHieger/nodejs-the-complete-guide/wiki)
