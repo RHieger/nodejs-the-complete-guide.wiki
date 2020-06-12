@@ -54,8 +54,15 @@ Figure 3.6 below gives a thumbnail sketch&mdash;for review purposes&mdash;of how
 
 Figure 3.7 below shows a definition of the function of **http** and **https** protocols, both of which are critical in Node.js development.
 
-![Fig. 3.7: A Sampling of Core Node.js Modules](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/section-3-http-https.fig3.7.png)
+![Fig. 3.7: Function of http and https Protocols](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/section-3-http-https.fig3.7.png)
 ##### Fig 3.7: Function of http and https Protocols
+
+***
+
+Figure 3.8 shows a sampling of core Node.js modules, the most important of which would be **http** and **https** for the purposes of Node.js development.
+
+![Fig. 3.8: Sampling of Node.js Core Modules](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/section-3-sampling-core-modules-fig3.8.png)
+##### Fig. 3.8 A Sampling of Core Node.js Modules
 
 ***
 
