@@ -10,4 +10,4 @@ This page contains ancillary study resources for Node.js categorized as follows:
 
 ***
 
-[Return to Wiki Home](https://github.com/RHieger/nodejms-the-complete-guide/wiki)
+[Return to Wiki Home](https://github.com/RHieger/nodejs-the-complete-guide/wiki)
