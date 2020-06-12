@@ -45,4 +45,11 @@ Figure 3.5 below outlines the key concepts that will be covered in this module.
 
 ***
 
+Figure 3.6 below gives a thumbnail sketch&mdash;for review purposes&mdash;of how the world wide web works.
+
+![Fig. 3.6: How the World Wide Web Works](https://github.com/RHieger/nodejs-the-complete-guide/blob/master/wiki-assets/section-3-how-web-works-fig3.6.png)
+##### Fig 3.6: How the World Wide Web Works
+
+***
+
 [Return to Wiki Home](https://github.com/RHieger/nodejs-the-complete-guide/wiki)
