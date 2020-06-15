@@ -12,7 +12,7 @@ This page contains ancillary study resources for Node.js categorized as follows:
 
 ### [Index | Node.js Documentation](https://nodejs.org/dist/latest/docs/api/)  
 
-## [The Node.js Event Loop, Timers, and process.nextTick() | Node.js](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/)  
+### [The Node.js Event Loop, Timers, and process.nextTick() | Node.js](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/)  
 
 ***
 
