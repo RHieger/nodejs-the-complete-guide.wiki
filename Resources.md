@@ -4,6 +4,18 @@ This page contains ancillary study resources for Node.js categorized as follows:
 
 **NOTE:** Ctrl-Click (PCs) or Cmd-Click (Macs) to open any of the links below in a separate tab.
 
+***
+
+## Official Documentation
+
+### [Guides | Node.js](https://nodejs.org/en/docs/guides/)  
+
+### [Index | Node.js Documentation](https://nodejs.org/dist/latest/docs/api/)  
+
+## [The Node.js Event Loop, Timers, and process.nextTick() | Node.js](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/)  
+
+***
+
 ## HTTP/HTTPS<br />(Hypertext Transfer Protocol/Secured Hypertext Transfer Protocol)
 
 ### [HTTP headers - HTTP | MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers)  
