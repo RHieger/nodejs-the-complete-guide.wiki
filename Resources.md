@@ -24,6 +24,8 @@ This page contains ancillary study resources for Node.js categorized as follows:
 
 ## Debugging Tools for Node.js
 
+### [Debugging - Getting Started | Node.js](https://nodejs.org/en/docs/guides/debugging-getting-started/)  
+
 ### [Debugging Node.js in Visual Studio Code](https://code.visualstudio.com/docs/nodejs/nodejs-debugging)  
 
 ***
