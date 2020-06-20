@@ -22,4 +22,10 @@ This page contains ancillary study resources for Node.js categorized as follows:
 
 ***
 
+## Debugging Tools for Node.js
+
+### [Debugging Node.js in Visual Studio Code](https://code.visualstudio.com/docs/nodejs/nodejs-debugging)  
+
+***
+
 [Return to Wiki Home](https://github.com/RHieger/nodejs-the-complete-guide/wiki)
