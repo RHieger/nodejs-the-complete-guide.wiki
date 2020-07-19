@@ -14,6 +14,10 @@ This page contains ancillary study resources for Node.js categorized as follows:
 
 ### [The Node.js Event Loop, Timers, and process.nextTick() | Node.js](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/)  
 
+### [Express 4.x - API Reference](https://expressjs.com/en/4x/api.html)
+
+### [Installing Express](https://expressjs.com/en/starter/installing.html)  
+
 ***
 
 ## HTTP/HTTPS<br />(Hypertext Transfer Protocol/Secured Hypertext Transfer Protocol)
