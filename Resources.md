@@ -18,6 +18,8 @@ This page contains ancillary study resources for Node.js categorized as follows:
 
 ### [Installing Express](https://expressjs.com/en/starter/installing.html)  
 
+### [Getting Started - Pug]( https://pugjs.org/api/getting-started.html)  
+
 ***
 
 ## HTTP/HTTPS<br />(Hypertext Transfer Protocol/Secured Hypertext Transfer Protocol)
