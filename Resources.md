@@ -18,13 +18,19 @@ This page contains ancillary study resources for Node.js categorized as follows:
 
 ### [Installing Express](https://expressjs.com/en/starter/installing.html)  
 
-### [Getting Started - Pug]( https://pugjs.org/api/getting-started.html)  
-
 ***
 
 ## HTTP/HTTPS<br />(Hypertext Transfer Protocol/Secured Hypertext Transfer Protocol)
 
 ### [HTTP headers - HTTP | MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers)  
+
+***
+
+## Template Engines
+
+### [Getting Started - Pug]( https://pugjs.org/api/getting-started.html)  
+
+### [Using template engines with Express](https://expressjs.com/en/guide/using-template-engines.html)  
 
 ***
 
